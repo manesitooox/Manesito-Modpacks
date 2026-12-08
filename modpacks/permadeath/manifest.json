@@ -16,6 +16,124 @@
     "release_tag": null,
     "asset_name": null
   },
-  "files": [],
+  "mod_source": {
+    "provider": "curseforge",
+    "manifest_type": "minecraftModpack",
+    "manifest_version": 1
+  },
+  "files": [
+    {
+      "name": "Embeddium",
+      "curseforge": {
+        "project_id": 908741,
+        "file_id": 5322311
+      },
+      "required": true
+    },
+    {
+      "name": "Entity Texture Features",
+      "curseforge": {
+        "project_id": 568563,
+        "file_id": 4291873
+      },
+      "required": true
+    },
+    {
+      "name": "Cloth Config API",
+      "curseforge": {
+        "project_id": 348521,
+        "file_id": 5729083
+      },
+      "required": true
+    },
+    {
+      "name": "FerriteCore",
+      "curseforge": {
+        "project_id": 429235,
+        "file_id": 4074330
+      },
+      "required": true
+    },
+    {
+      "name": "Konkrete",
+      "curseforge": {
+        "project_id": 410295,
+        "file_id": 4514901
+      },
+      "required": true
+    },
+    {
+      "name": "Drippy Loading Screen",
+      "curseforge": {
+        "project_id": 511770,
+        "file_id": 4590532
+      },
+      "required": true
+    },
+    {
+      "name": "Iceberg",
+      "curseforge": {
+        "project_id": 520110,
+        "file_id": 3943132
+      },
+      "required": true
+    },
+    {
+      "name": "Chat Heads",
+      "curseforge": {
+        "project_id": 407206,
+        "file_id": 3570671
+      },
+      "required": true
+    },
+    {
+      "name": "CustomSkinLoader",
+      "curseforge": {
+        "project_id": 286924,
+        "file_id": 9023814
+      },
+      "required": true
+    },
+    {
+      "name": "Mouse Tweaks",
+      "curseforge": {
+        "project_id": 60089,
+        "file_id": 3202662
+      },
+      "required": true
+    },
+    {
+      "name": "Item Highlighter",
+      "curseforge": {
+        "project_id": 521590,
+        "file_id": 3514530
+      },
+      "required": true
+    },
+    {
+      "name": "Just Zoom",
+      "curseforge": {
+        "project_id": 561885,
+        "file_id": 4646293
+      },
+      "required": true
+    },
+    {
+      "name": "FancyMenu",
+      "curseforge": {
+        "project_id": 367706,
+        "file_id": 4655938
+      },
+      "required": true
+    },
+    {
+      "name": "AppleSkin",
+      "curseforge": {
+        "project_id": 248787,
+        "file_id": 4770812
+      },
+      "required": true
+    }
+  ],
   "overrides_directory": "overrides"
 }
