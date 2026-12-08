@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "permadeath",
+  "name": "Permadeath",
+  "description": "Modpack oficial Permadeath para Manesito Client.",
+  "status": "draft",
+  "minecraft": {
+    "version": "1.16.5"
+  },
+  "loader": {
+    "type": "forge",
+    "version": "36.2.34"
+  },
+  "distribution": {
+    "provider": "github-releases",
+    "release_tag": null,
+    "asset_name": null
+  },
+  "files": [],
+  "overrides_directory": "overrides"
+}
