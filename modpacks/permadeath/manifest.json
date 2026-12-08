@@ -13,8 +13,8 @@
   },
   "distribution": {
     "provider": "github-releases",
-    "release_tag": null,
-    "asset_name": null
+    "release_tag": "permadeath-v1.0.0",
+    "asset_name": "Permadeath-1.0.0.zip"
   },
   "mod_source": {
     "provider": "curseforge",
