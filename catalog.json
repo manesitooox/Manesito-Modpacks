@@ -1,4 +1,14 @@
 {
   "schema_version": 1,
-  "modpacks": []
+  "modpacks": [
+    {
+      "id": "permadeath",
+      "name": "Permadeath",
+      "description": "Modpack oficial para Minecraft 1.16.5 con Forge.",
+      "version": "1.0.0",
+      "status": "prerelease",
+      "manifest_url": "https://raw.githubusercontent.com/manesitooox/Manesito-Modpacks/main/modpacks/permadeath/manifest.json",
+      "release_url": "https://github.com/manesitooox/Manesito-Modpacks/releases/tag/permadeath-v1.0.0"
+    }
+  ]
 }
