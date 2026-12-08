@@ -3,7 +3,7 @@
   "id": "permadeath",
   "name": "Permadeath",
   "description": "Modpack oficial Permadeath para Manesito Client.",
-  "status": "draft",
+  "status": "prerelease",
   "minecraft": {
     "version": "1.16.5"
   },
@@ -14,7 +14,10 @@
   "distribution": {
     "provider": "github-releases",
     "release_tag": "permadeath-v1.0.0",
-    "asset_name": "Permadeath-1.0.0.zip"
+    "release_url": "https://github.com/manesitooox/Manesito-Modpacks/releases/tag/permadeath-v1.0.0",
+    "asset_name": "Permadeath-1.0.0.zip",
+    "download_url": "https://github.com/manesitooox/Manesito-Modpacks/releases/download/permadeath-v1.0.0/Permadeath-1.0.0.zip",
+    "sha256": "2379536466a135b2682a700c053458f7028972cc7c4124c75c0dabaaf1160f7c"
   },
   "mod_source": {
     "provider": "curseforge",
