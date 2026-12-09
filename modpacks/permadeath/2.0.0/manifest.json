@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "id": "permadeath",
+  "name": "Permadeath",
+  "description": "Modpack oficial Permadeath 2.0.0 para Minecraft 1.20.1 con Forge 47.4.28.",
+  "version": "2.0.0",
+  "status": "prerelease",
+  "minecraft": {
+    "version": "1.20.1"
+  },
+  "loader": {
+    "type": "forge",
+    "version": "47.4.28"
+  },
+  "distribution": {
+    "provider": "github-releases",
+    "release_tag": "permadeath-v2.0.0",
+    "release_url": "https://github.com/manesitooox/Manesito-Modpacks/releases/tag/permadeath-v2.0.0",
+    "asset_name": "Permadeath-2.0.0.zip",
+    "download_url": "https://github.com/manesitooox/Manesito-Modpacks/releases/download/permadeath-v2.0.0/Permadeath-2.0.0.zip",
+    "sha256": "5d2dc0f37eedab83a13a525038831f85e33f8e217449980a04a3979d0ed27289"
+  },
+  "mod_source": {
+    "provider": "curseforge",
+    "manifest_type": "minecraftModpack",
+    "manifest_version": 1
+  },
+  "files": [
+    {
+      "curseforge": {
+        "project_id": 248787,
+        "file_id": 4770828
+      },
+      "required": true
+    },
+    {
+      "curseforge": {
+        "project_id": 367706,
+        "file_id": 10089125
+      },
+      "required": true
+    },
+    {
+      "curseforge": {
+        "project_id": 949555,
+        "file_id": 9858836
+      },
+      "required": true
+    },
+    {
+      "curseforge": {
+        "project_id": 1238099,
+        "file_id": 9349308
+      },
+      "required": true
+    },
+    {
+      "curseforge": {
+        "project_id": 511770,
+        "file_id": 10090162
+      },
+      "required": true
+    },
+    {
+      "curseforge": {
+        "project_id": 429235,
+        "file_id": 4810975
+      },
+      "required": true
+    },
+    {
+      "curseforge": {
+        "project_id": 521590,
+        "file_id": 4985588
+      },
+      "required": true
+    },
+    {
+      "curseforge": {
+        "project_id": 520110,
+        "file_id": 5838149
+      },
+      "required": true
+    },
+    {
+      "curseforge": {
+        "project_id": 667299,
+        "file_id": 6336646
+      },
+      "required": true
+    },
+    {
+      "curseforge": {
+        "project_id": 561885,
+        "file_id": 9325446
+      },
+      "required": true
+    },
+    {
+      "curseforge": {
+        "project_id": 60089,
+        "file_id": 5338457
+      },
+      "required": true
+    },
+    {
+      "curseforge": {
+        "project_id": 844662,
+        "file_id": 9921703
+      },
+      "required": true
+    },
+    {
+      "curseforge": {
+        "project_id": 407206,
+        "file_id": 8642487
+      },
+      "required": true
+    },
+    {
+      "curseforge": {
+        "project_id": 1021685,
+        "file_id": 6023593
+      },
+      "required": true
+    },
+    {
+      "curseforge": {
+        "project_id": 1748527,
+        "file_id": 10142539
+      },
+      "required": true
+    },
+    {
+      "curseforge": {
+        "project_id": 1717758,
+        "file_id": 9401398
+      },
+      "required": true
+    },
+    {
+      "curseforge": {
+        "project_id": 908741,
+        "file_id": 5681725
+      },
+      "required": true
+    },
+    {
+      "curseforge": {
+        "project_id": 448233,
+        "file_id": 10144385
+      },
+      "required": true
+    },
+    {
+      "curseforge": {
+        "project_id": 916747,
+        "file_id": 9588804
+      },
+      "required": true
+    },
+    {
+      "curseforge": {
+        "project_id": 286924,
+        "file_id": 9023814
+      },
+      "required": true
+    },
+    {
+      "curseforge": {
+        "project_id": 938643,
+        "file_id": 5109692
+      },
+      "required": true
+    },
+    {
+      "curseforge": {
+        "project_id": 568563,
+        "file_id": 9883828
+      },
+      "required": true
+    },
+    {
+      "curseforge": {
+        "project_id": 419699,
+        "file_id": 5137938
+      },
+      "required": true
+    },
+    {
+      "curseforge": {
+        "project_id": 410295,
+        "file_id": 5028413
+      },
+      "required": true
+    }
+  ],
+  "overrides_directory": "overrides"
+}
